@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extracted Cornerstone Review Test</title>
+<style>
+  body{font-family:Arial, sans-serif;background:#0f1117;color:#f1f1f1;margin:0;padding:20px;}
+  .wrap{max-width:1000px;margin:0 auto;}
+  h1{margin-bottom:5px;}
+  .note{color:#b7b7b7;margin-bottom:22px;}
+  .question{background:#1b2130;border:1px solid #323a4d;border-radius:10px;padding:16px;margin:16px 0;}
+  .question h3{font-size:17px;margin-top:0;line-height:1.35;}
+  label{display:block;background:#252d3f;margin:7px 0;padding:9px;border-radius:7px;cursor:pointer;}
+  label:hover{background:#313b52;}
+  button{background:#557cff;color:white;border:none;border-radius:8px;padding:12px 18px;font-size:16px;cursor:pointer;margin:18px 8px 18px 0;}
+  .result{font-size:20px;font-weight:bold;margin:18px 0;}
+  .explain{display:none;margin-top:10px;padding:10px;border-radius:6px;}
+  .correct{background:#123d24;color:#a7ffbd;}
+  .wrong{background:#4a1d1d;color:#ffb4b4;}
+  .answerKey{display:none;background:#151a24;border:1px solid #323a4d;border-radius:10px;padding:15px;margin-top:20px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Extracted Cornerstone Review Test</h1>
+<p class="note">Built from the readable questions in your screenshots. Select answers, submit, and review corrections.</p>
+<form id="quiz"></form>
+<button type="button" onclick="gradeQuiz()">Submit Test</button>
+<button type="button" onclick="showKey()">Show Answer Key</button>
+<div id="score" class="result"></div>
+<div id="key" class="answerKey"></div>
+</div>
+<script>
+const questions = [
+{q:"In a diverse work place, “change is inevitable.”",a:["Growth is usually a failure","Growth is optional","Growth is easy","Growth is unnecessary"],c:1},
+{q:"Regarding the commission of a crime, Members of Congress have:",a:["Limited immunity","Special immunity","Conditional immunity","No immunity"],c:3},
+{q:"What is the first step with communicating the RAIN / LCAN phase of the process?",a:["Lacrimation","Location - specific to general","Location - general to specific","Latitude"],c:2},
+{q:"What are the isolation distances for each state of matter?",a:["25ft - solids, 50ft - liquid, 100ft - gas","75ft - solids, 150ft - liquid, 300ft - gas","1000ft - solid, 200ft - liquid, 400ft - gas","200ft - solid, 400ft - liquid, 800ft - gas"],c:1},
+{q:"If the subject is being taken into custody for mental observation and has suffered physical injuries that require medical attention, the subject should be transported to:",a:["CPEP","Central Cell Block","Prisoner Processing","George Washington Hospital"],c:3},
+{q:"When it has been determined that an individual requires emergency hospitalization for mental observation, the committing officer will draw a CFN and CCN, initiate a Sick Person MO to Hospital report in MARK 43, and complete:",a:["PD-163 Arrest Report","PD-313 Arrestee Injury/Illness Report","FD-12 Emergency Hospitalization Form","PD-76 Contact / Stop Report"],c:2},
+{q:"If the decision is made to take an EDP into custody for mental observation, they will be transported to:",a:["George Washington Hospital","Central Cell Block","Back to their residence","D.C. General (CPEP)"],c:3}
+];
+</script>
+</body>
+</html>
